@@ -43,8 +43,8 @@
   color: #555;
   font-weight: 600;
 }
+
 .load-more {
-  display: block;
   margin: 32px auto;
   padding: 12px 32px;
   font-size: 16px;
@@ -59,11 +59,9 @@
 .load-more:hover {
   background-color: #3a5ce0;
 }
+
 .form {
   display: flex;
   gap: 12px;
   margin-bottom: 32px;
-}
-.load-more[hidden] {
-  display: none;
 }
