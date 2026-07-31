@@ -64,3 +64,6 @@
   gap: 12px;
   margin-bottom: 32px;
 }
+.load-more[hidden] {
+  display: none;
+}
